@@ -114,7 +114,6 @@
 
 ###
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/Rosh264/Rosh264/snake-output/snake.svg" alt="Snake animation" />
 
 ###
 
