@@ -1,3 +1,5 @@
+<img align="right" height="195" src="https://raw.githubusercontent.com/Rosh264/Rosh264/main/roshan-robotics.png" alt="Roshan Robotics" />
+
 <div align="center">
 
 # Hi, I'm Roshan Sharma 👋
@@ -12,6 +14,8 @@ Bengaluru, Karnataka, India · B.Tech Robotics Engineering — Garden City Unive
 [![GitHub](https://img.shields.io/badge/GitHub-Rosh264-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rosh264)
 
 </div>
+
+<br clear="right"/>
 
 ---
 
