@@ -1,124 +1,74 @@
-<img align="right" height="195" src="https://raw.githubusercontent.com/Rosh264/Rosh264/main/roshan-robotics.png" />
+<div align="center">
 
-###
+# Hi, I'm Roshan Sharma 👋
 
-<h1 align="center">hey I'm 👋<br>Roshan Sharma</h1>
+**Robotics Engineering Undergraduate · AWS Cloud, Computer Vision & Full-Stack Systems**
 
-###
+Bengaluru, Karnataka, India · B.Tech Robotics Engineering — Garden City University
+
+[![Email](https://img.shields.io/badge/Email-roshansharma9591%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:roshansharma9591@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-roshan--sharma--rosh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roshan-sharma-rosh/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-111318?style=flat-square&logo=netlify&logoColor=white)](https://roshansharmaportfolio.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Rosh264-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rosh264)
+
+</div>
+
+---
+
+### About Me
+
+Final-year Robotics Engineering undergraduate building end-to-end systems across **AWS serverless cloud**, **computer vision**, **ROS 2 telemetry**, and **full-stack web apps**. Focused on shipping practical, production-ready software that solves real-world problems.
+
+- **Education:** B.Tech in Robotics Engineering — Garden City University, Bengaluru
+- **Currently Building:** [AWS Serverless MDM Cleanser](https://github.com/Rosh264/aws-serverless-mdm-cleanser) — Automated ERP master data cleansing & deduplication on AWS
+- **Focus Areas:** AWS Serverless (`Lambda` / `S3` / `Bedrock`), Robotics (`ROS 2` / `C++`), Computer Vision (`YOLOv8` / `OpenCV`), Full-Stack (`React` / `FastAPI` / `Supabase`)
+
+---
+
+### Featured Projects
+
+| Project | Stack | Highlights |
+|---|---|---|
+| **[AWS Serverless MDM Cleanser](https://github.com/Rosh264/aws-serverless-mdm-cleanser)** | `AWS Lambda` · `Amazon S3` · `Amazon Bedrock` · `Python` | Event-driven serverless pipeline that cleans, normalizes, and deduplicates messy ERP master data with S3 Versioning audit trails and Nova Micro AI normalization. |
+| **[RoboDoc](https://github.com/Rosh264/RoboDoc)** | `ROS 2 (Jazzy)` · `C++` · `CMake` · `Google Test` · `Foxglove` | Robotics telemetry and health-monitoring package with automated C++ unit testing (`test_health_calculator`) and live Foxglove Bridge dashboard integration. |
+| **VisionInspect AI** | `Python` · `YOLOv8` · `OpenCV` · `FastAPI` · `Supabase` | Aircraft structural defect detection web app pairing a fine-tuned YOLOv8 inference pipeline with a FastAPI backend and Supabase storage. |
+| **GCU NOW** | `React` · `TypeScript` · `Tailwind CSS` · `Supabase` | Multi-role campus placement SaaS portal featuring dedicated Admin, Student, and Company HR dashboards plus AI-assisted mock interview workflows. |
+
+---
+
+### Technical Skills
+
+**Languages & Core**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/MySQL%20%7C%20Postgres-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/Ubuntu%20%2F%20WSL-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+
+**AWS Cloud & DevOps**  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logoColor=FF9900)
+![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square)
+![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-1A73E8?style=flat-square)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Robotics, AI & Full-Stack**  
+![ROS 2](https://img.shields.io/badge/ROS%202%20Jazzy-22314E?style=flat-square&logo=ros&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111318?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+
+---
+
+### GitHub Stats
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/roshan-sharma-rosh/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
-  </a>
-  <a href="https://roshansharmaportfolio.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=dev.to&label=&color=0A0A0A&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="portfolio logo" />
-  </a>
-  <a href="mailto:roshansharma9591@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo" />
-  </a>
-  <a href="https://www.instagram.com/roshan_rosh_264/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo" />
-  </a>
-  <a href="https://wa.me/917975780239" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="whatsapp logo" />
-  </a>
-</div>
-
-###
-
-<div align="center">
-  <img src="https://count.getloli.com/@:Rosh264?theme=booru-vp&padding=7&offset=3&scale=0.6&align=top&pixelated=0&darkmode=auto" alt="profile views" />
-</div>
-
-###
-
-<h3 align="left">👨‍💻 About Me</h3>
-
-<p align="left">
-  My name is Roshan Sharma and I'm a final-year Robotics Engineering student from Bangalore, India. I build software, cloud, and robotics projects that solve real-world problems.<br><br>
-  🤖 I build software, AI, cloud, and robotics projects focused on solving real-world problems.<br>
-  💻 I work mainly with Python, C++, JavaScript/TypeScript, React, FastAPI, Docker, Linux, and ROS 2.<br>
-  ☁️ I explore Cloud/DevOps, AI/ML, automation, and distributed systems.<br>
-  🚀 I enjoy turning ideas into practical, working products.
-</p>
-
-###
-
-<h3 align="left">🛠 Languages and Tools I Use</h3>
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="aws logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cplusplus logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=fastapi" height="40" alt="fastapi logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/git/F05032" height="40" alt="git logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/gitlab/FC6D26" height="40" alt="gitlab logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="40" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/mongodb/47A248" height="40" alt="mongodb logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="40" alt="mysql logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/opencv/5C3EE8" height="40" alt="opencv logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" height="40" alt="pytorch logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" alt="tailwindcss logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" height="40" alt="tensorflow logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/terraform/7B42BC" height="40" alt="terraform logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/ubuntu/E95420" height="40" alt="ubuntu logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=arduino" height="40" alt="arduino logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" />
-</div>
-
-###
-
-<h3 align="left">🔥 My Stats</h3>
-
-<div align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=Rosh264&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Roshan's GitHub Stats" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rosh264&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
-<br>
-
-<div align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=Rosh264&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rosh264/Rosh264/pacman-output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rosh264/Rosh264/pacman-output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Rosh264/Rosh264/pacman-output/pacman-contribution-graph.svg">
-</picture>
-
-###
-
-<div>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=82&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Rosh264&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true" alt="Roshan's GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rosh264&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Top Languages" />
 </div>
